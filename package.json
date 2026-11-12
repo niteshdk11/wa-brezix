@@ -1,0 +1,42 @@
+{
+  "name": "wa-brezix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WhatsApp Basics by Brezix — Lightweight QR WhatsApp connector with Templates & Lead Magnet Auto-Reply Workflow.",
+  "scripts": {
+    "dev": "concurrently -n ENGINE,WEB -c green,cyan \"npm run dev:engine\" \"npm run dev:web\"",
+    "dev:engine": "tsx watch engine/server.ts",
+    "dev:web": "next dev -p 3000",
+    "build": "next build",
+    "start": "concurrently -n ENGINE,WEB -c green,cyan \"tsx engine/server.ts\" \"next start -p 3000\"",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "node scripts/patch-casileys.mjs"
+  },
+  "dependencies": {
+    "@kaels/casileys": "github:kyleee-max/casileys#093ee781cab2760380ddc463b79959aeea6472e4",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "multer": "^2.0.1",
+    "next": "^15.3.2",
+    "pino": "^9.7.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/cors": "^2.8.18",
+    "@types/express": "^5.0.2",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.15.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.5",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.1.7",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
