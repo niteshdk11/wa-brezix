@@ -132,9 +132,9 @@ export default function Sidebar() {
 
         {/* Upgrade Card */}
         <div className="mt-auto rounded-2xl border border-slate-200 bg-gradient-to-br from-slate-900 to-slate-800 p-4 text-white shadow-sm">
-          <p className="text-xs font-bold">Need More Power?</p>
+          <p className="text-xs font-bold">Need End-to-End Automation?</p>
           <p className="mt-1 text-[11px] leading-relaxed text-slate-300">
-            Unlock Carousels, AI Chatbot, CRM &amp; Official Meta API.
+            Custom WhatsApp solutions for Real Estate or any business — let&apos;s connect.
           </p>
           <a
             href="https://www.justautomate.pro"
@@ -142,7 +142,7 @@ export default function Sidebar() {
             rel="noreferrer"
             className="mt-3 inline-flex w-full items-center justify-center gap-1 rounded-xl bg-emerald-500 px-3 py-2 text-xs font-bold text-white hover:bg-emerald-400 transition"
           >
-            Upgrade to Pro <ArrowUpRight size={13} />
+            Connect on JustAutomate <ArrowUpRight size={13} />
           </a>
         </div>
       </aside>

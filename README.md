@@ -25,4 +25,4 @@ Open **http://localhost:3000**:
 
 ---
 
-Need **Interactive Carousels, Buttons, AI Chatbot, CRM & Official Meta WhatsApp API**? Check out [justautomate.pro](https://www.justautomate.pro).
+Need an **end-to-end WhatsApp automation solution for Real Estate or any custom business**? Let's connect → [justautomate.pro](https://www.justautomate.pro/)
